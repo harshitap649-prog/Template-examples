@@ -1,0 +1,15 @@
+{
+  "name": "ngo-homepage",
+  "version": "1.0.0",
+  "description": "Clean Modern NGO Home Page",
+  "scripts": {
+    "dev": "npx live-server --port=3000 --open=/index.html",
+    "start": "npx live-server --port=3000 --open=/index.html"
+  },
+  "keywords": ["ngo", "animal-rescue", "homepage"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  }
+}
